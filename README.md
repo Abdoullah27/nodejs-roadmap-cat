@@ -32,73 +32,146 @@ By the end of this level, the learner should learn:
   </thead>
   <tbody>
     <tr>
-      <td><strong>Week 1</strong></td>
+      <td align="center"><strong>Week 1</strong></td>
       <td>
-        <strong>🎞️ Resources</strong>
-        <br><br>
-        <strong>🌏 Arabic</strong>
+        <p><strong>🎞️ Resources</strong></p>
+        <p>🌏 Arabic</p>
         <ul>
-          <li>Asem Saafan (How the Web Works)</li>
-          <li>Yehia Tech (HTML &amp; CSS in 90 Mins) <em>— or Codezilla (HTML &amp; CSS Crash Course)</em></li>
-          <li>Elzero Web School (Work With Chrome DevTools - JS #004)</li>
-          <li><em>(Optional)</em> Abdelrahman Gamal (HTML &amp; CSS Crash Courses)</li>
+          <li>How the Internet Works
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=jN3Rx3VyvdU">OctuCode</a></li>
+            </ul>
+          </li>
+          <li>HTML &amp; CSS Crash Course
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=Pwatx1n1Ws0">Yehia Tech (90 Mins)</a></li>
+            </ul>
+          </li>
+          <li>Chrome Dev Tools
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=ig_1bvufUPo">Elzero Web School (Basics)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=qjHAtN1pXFI">Osama Romih (Network &amp; Application)</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>🌏 English</strong>
+        <p>🌏 English</p>
         <ul>
-          <li>Programming with Mosh (HTML &amp; CSS Crash Course — covers How the Web Works, HTTP &amp; DevTools)</li>
-          <li>ZeroDay Gym (Master Chrome DevTools in 30 Minutes) <em>— or freeCodeCamp (Chrome DevTools Crash Course)</em></li>
-          <li>Chrome for Developers (Official DevTools Docs — Network &amp; Application Tabs)</li>
+          <li>How the Internet Works
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=sMHzfigUxz4">ByteByteGo</a></li>
+            </ul>
+          </li>
+          <li>HTML &amp; CSS Crash Course
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=qz0aGYrrlhU">Programming with Mosh</a></li>
+            </ul>
+          </li>
+          <li>Chrome Dev Tools
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=fxplz32rgEQ">Koding 101</a></li>
+              <li><a href="https://www.youtube.com/watch?v=e1gAyQuIFQo">Chrome for Developers (Network Tab)</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>📃 Task</strong>
-        <ul>
-          <li>Level 0: Week 1 Quiz</li>
-        </ul>
+        <p><strong>📃 Task</strong></p>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSccZkQkxZGI7U0Ub3G4gkdeB1kQS543r0Ke8oc1GxQGPsUqaA/viewform">Level 0: Week 1 Quiz</a></p>
       </td>
     </tr>
     <tr>
-      <td><strong>Week 2</strong></td>
+      <td align="center"><strong>Week 2</strong></td>
       <td>
-        <strong>🎞️ Resources</strong>
-        <br><br>
-        <strong>🌏 Arabic</strong>
+        <p><strong>🎞️ Resources</strong></p>
+        <p>🌏 Arabic</p>
         <ul>
-          <li>Elzero Web School (Learn Command Line)</li>
-          <li>Big Data Arabic (Git &amp; GitHub)</li>
-          <li>GeekHood (What is a database?)</li>
-          <li>JobStack (SQL vs NoSQL Databases)</li>
+          <li>Command Line Basics
+            <ul>
+              <li><a href="https://www.youtube.com/playlist?list=PLDoPjvoNmBAxzNO8ixW83Sf8FnLy_MkUT">Elzero Web School</a></li>
+            </ul>
+          </li>
+          <li>Git &amp; GitHub
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=N7qWNQxFq90">Yehia Tech (Crash Course)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=Q6G-J54vgKc">Big Data Arabic (Optional Deep Dive)</a></li>
+            </ul>
+          </li>
+          <li>What is a database?
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=rQKJFlsifR8">GeekHood</a></li>
+            </ul>
+          </li>
+          <li>SQL vs NoSQL Databases
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=_EMBGCo5rCw">Yehia Tech</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>🌏 English</strong>
+        <p>🌏 English</p>
         <ul>
-          <li>freeCodeCamp (Git &amp; GitHub)</li>
-          <li>Giraffe Academy (What is a database?)</li>
-          <li>Academind (SQL vs NoSQL Databases)</li>
+          <li>Command Line Basics
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=mABpAI-pCw0">freeCodeCamp</a></li>
+            </ul>
+          </li>
+          <li>Git &amp; GitHub
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=mAFoROnOfHs">freeCodeCamp (2026)</a></li>
+            </ul>
+          </li>
+          <li>What is a database?
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=_Q07-8e3UbI">Giraffe Academy</a></li>
+            </ul>
+          </li>
+          <li>SQL vs NoSQL Databases
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=ZS_kXvOeQ5Y">Academind</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>📃 Task</strong>
-        <ul>
-          <li>Level 0: Week 2 Quiz</li>
-        </ul>
+        <p><strong>📃 Task</strong></p>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSckNevVyZjGskPr5SM5otcZrEgdHdWsCBfvJV1ka7lt4uhuOA/viewform">Level 0: Week 2 Quiz</a></p>
       </td>
     </tr>
     <tr>
-      <td><strong>Week 3</strong></td>
+      <td align="center"><strong>Week 3</strong></td>
       <td>
-        <strong>🎞️ Resources</strong>
-        <br><br>
-        <strong>🌏 Arabic</strong>
+        <p><strong>🎞️ Resources</strong></p>
+        <p>🌏 Arabic</p>
         <ul>
-          <li>Networking (Networking for Web Developers)</li>
-          <li>HTTP vs HTTPS (Request/Response Lifecycle &amp; Encryption)</li>
+          <li>Networking for Web Developers
+            <ul>
+              <li><a href="https://www.youtube.com/playlist?list=PLNE3WjwctlOy1ekMfZl9AbLyFivSgsfml">Seif El-Din Sweilam</a></li>
+              <li><a href="https://www.youtube.com/watch?v=ctojbQH5apc">Ali Shahin (Quick Intro)</a></li>
+            </ul>
+          </li>
+          <li>HTTP &amp; HTTPS
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=pi4gaFDBtMc">EraaSoft (HTTP Protocol)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=LxDYl0RZr4s">Mohamed Elkashef (HTTP vs HTTPS)</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>🌏 English</strong>
+        <p>🌏 English</p>
         <ul>
-          <li>Network Direction (Network Fundamentals)</li>
-          <li>ByteByteGo (DNS)</li>
-          <li>Traversy Media (HTTP Crash Course &amp; Exploration)</li>
+          <li>Network Fundamentals
+            <ul>
+              <li><a href="https://www.youtube.com/playlist?list=PLDQaRcbiSnqF5U8ffMgZzS7fq1rHUI3Q8">Network Direction</a></li>
+            </ul>
+          </li>
+          <li>DNS &amp; How URLs Work
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=27r4Bzuj5NQ">ByteByteGo (DNS)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=AlkDbnbv7dk">ByteByteGo (Typing a URL)</a></li>
+            </ul>
+          </li>
+          <li>HTTP Crash Course
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=iYM2zFP3Zn0">Traversy Media</a></li>
+            </ul>
+          </li>
         </ul>
-        <strong>📃 Task</strong>
-        <ul>
-          <li>Level 0: Week 3 Quiz</li>
-        </ul>
+        <p><strong>📃 Task</strong></p>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScB8MEoJEWOpbGW9VVFquEbY0E7aFZtHSEuE7w4NGCoG9dZcg/viewform">Level 0: Week 3 Quiz</a></p>
       </td>
     </tr>
   </tbody>
