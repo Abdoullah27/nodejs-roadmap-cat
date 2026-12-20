@@ -1,14 +1,11 @@
 # Backend with NodeJS Roadmap
-By [Seif El-Din Sweilam](https://github.com/saifsweelam) for Backend Circle in <img src="https://avatars.githubusercontent.com/cat-backend-nodejs" width="18" height="18"> [CAT-Reloaded](https://github.com/CATReloaded)
+By [ِAbdalla Esmat]([https://github.com/saifsweelam](https://github.com/Abdoullah27) for Backend Circle in <img src="https://avatars.githubusercontent.com/cat-backend-nodejs" width="18" height="18"> [CAT-Reloaded](https://github.com/CATReloaded)
 
 ## Inroduction
 The purpose of this roadmap is to collect and organize open-source resources for learners seeking to learn Back-End Development and use `node.js` as a development environment. There are direct and indirect topics that are supposed to improve the technical skills of the learner.
 
 Topics are ordered and organized according to the vision of the planner, this order isn't at all obligatory but it's recommended to ensure that the learner doesn't face much problems.
 
-> #### **NOTE**  
-> This is **Version 1** of the roadmap.  
-> 🚧 **Version 2 is currently in progress** in the [`v2` branch](https://github.com/cat-backend-nodejs/nodejs-roadmap/tree/v2). It will have more updated resources.
 
 ## Content
 
