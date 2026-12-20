@@ -139,8 +139,7 @@ By the end of this level, the learner should learn:
         <ul>
           <li>Networking for Web Developers
             <ul>
-              <li><a href="https://www.youtube.com/playlist?list=PLNE3WjwctlOy1ekMfZl9AbLyFivSgsfml">Seif El-Din Sweilam</a></li>
-              <li><a href="https://www.youtube.com/watch?v=ctojbQH5apc">Ali Shahin (Quick Intro)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=T-IriB2CLgE">Mohammad Mansour</a></li>
             </ul>
           </li>
           <li>HTTP &amp; HTTPS
@@ -154,8 +153,7 @@ By the end of this level, the learner should learn:
         <ul>
           <li>Network Fundamentals
             <ul>
-              <li><a href="https://www.youtube.com/playlist?list=PLDQaRcbiSnqF5U8ffMgZzS7fq1rHUI3Q8">Network Direction</a></li>
-            </ul>
+              <li><a href="https://www.youtube.com/watch?v=bdeV_TjNfFA">Tech With Diego (Networking 101)</a></li>            </ul>
           </li>
           <li>DNS &amp; How URLs Work
             <ul>
