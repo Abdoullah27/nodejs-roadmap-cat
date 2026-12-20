@@ -35,7 +35,7 @@ By the end of this level, the learner should learn:
       <td align="center"><strong>Week 1</strong></td>
       <td>
         <p><strong>🎞️ Resources</strong></p>
-        <p>🌏 Arabic</p>
+        <p>🌏 Arabic ~ 1h 55m</p>
         <ul>
           <li>How the Internet Works
             <ul>
@@ -54,7 +54,7 @@ By the end of this level, the learner should learn:
             </ul>
           </li>
         </ul>
-        <p>🌏 English</p>
+        <p>🌏 English ~ 1h 45m</p>
         <ul>
           <li>How the Internet Works
             <ul>
@@ -81,7 +81,7 @@ By the end of this level, the learner should learn:
       <td align="center"><strong>Week 2</strong></td>
       <td>
         <p><strong>🎞️ Resources</strong></p>
-        <p>🌏 Arabic</p>
+        <p>🌏 Arabic ~ 2h 25m</p>
         <ul>
           <li>Command Line Basics
             <ul>
@@ -104,7 +104,7 @@ By the end of this level, the learner should learn:
             </ul>
           </li>
         </ul>
-        <p>🌏 English</p>
+        <p>🌏 English ~ 2h 50m</p>
         <ul>
           <li>Command Line Basics
             <ul>
@@ -132,12 +132,10 @@ By the end of this level, the learner should learn:
       </td>
     </tr>
     <tr>
-    <tr>
-<tr>
       <td align="center"><strong>Week 3</strong></td>
       <td>
         <p><strong>🎞️ Resources</strong></p>
-        <p>🌏 Arabic</p>
+        <p>🌏 Arabic ~ 2h 50m</p>
         <ul>
           <li>Networking &amp; Models
             <ul>
@@ -171,7 +169,7 @@ By the end of this level, the learner should learn:
             </ul>
           </li>
         </ul>
-        <p>🌏 English</p>
+        <p>🌏 English ~ 3h 25m</p>
         <ul>
           <li>Networking &amp; Models
             <ul>
@@ -207,10 +205,8 @@ By the end of this level, the learner should learn:
         <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScB8MEoJEWOpbGW9VVFquEbY0E7aFZtHSEuE7w4NGCoG9dZcg/viewform">Level 0: Week 3 Quiz</a></p>
       </td>
     </tr>
-    </tr>
   </tbody>
 </table>
-
 
 ### Level 1
 
