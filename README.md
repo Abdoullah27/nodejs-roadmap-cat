@@ -133,62 +133,80 @@ By the end of this level, the learner should learn:
     </tr>
     <tr>
     <tr>
+<tr>
       <td align="center"><strong>Week 3</strong></td>
       <td>
         <p><strong>🎞️ Resources</strong></p>
-        <p>🌏 Arabic <em>(~2h 50m)</em></p>
+        <p>🌏 Arabic</p>
         <ul>
-          <li>Networking Fundamentals
+          <li>Networking &amp; Models
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=ctojbQH5apc">Ali Shahin — Networking From Scratch (15m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=61kRxdZ5p-o">IT Dose — OSI Model (20m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=MfNheIcKCmM">IT Dose — TCP/IP vs OSI &amp; TCP/UDP (13m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=Nnv36wG_iCI">IT Dose — IP Address, Subnet &amp; NAT (14m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=RxFgqeyXh6c">IT Dose — Ports &amp; Port Numbers (11m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=XoDs9lokG1k">Cyberanda — TCP Protocol &amp; Handshakes (17m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=ctojbQH5apc">Ali Shahin (Intro)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=61kRxdZ5p-o">IT Dose (OSI Model)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=MfNheIcKCmM">IT Dose (TCP/IP)</a></li>
+            </ul>
+          </li>
+          <li>IP, Ports &amp; TCP
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=Nnv36wG_iCI">IT Dose (IP &amp; NAT)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=RxFgqeyXh6c">IT Dose (Ports)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=XoDs9lokG1k">Cyberanda (TCP Handshake)</a></li>
             </ul>
           </li>
           <li>DNS
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=s-9143t3cHA">IT Dose — DNS Explained (7m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=s-9143t3cHA">IT Dose</a></li>
             </ul>
           </li>
-          <li>HTTP, HTTPS &amp; TLS
+          <li>HTTP
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=pi4gaFDBtMc">EraaSoft — HTTP Protocol in Detail (22m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=PsdimP_-TKY">Ebrahem — HTTP Methods, Request &amp; Response Headers (27m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=LxDYl0RZr4s">Mohamed Elkashef — HTTP vs HTTPS (16m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=fBJAFYwEmnM">التقنية ببساطة — HTTPS, SSL/TLS &amp; Handshake (8m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=pi4gaFDBtMc">EraaSoft (Protocol)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=PsdimP_-TKY">Ebrahem (Methods &amp; Headers)</a></li>
+            </ul>
+          </li>
+          <li>HTTPS &amp; TLS
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=LxDYl0RZr4s">Mohamed Elkashef (HTTP vs HTTPS)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=fBJAFYwEmnM">التقنية ببساطة</a></li>
             </ul>
           </li>
         </ul>
-        <p>🌏 English <em>(~3h 25m)</em></p>
+        <p>🌏 English</p>
         <ul>
-          <li>Networking Fundamentals
+          <li>Networking &amp; Models
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=CRdL1PcherM">NetworkChuck — TCP/IP &amp; OSI Model (12m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=ltBWJIhcjpA">Dmitry Figol — Networking Fundamentals Crash Course (1h 08m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=g2fT-g9PX9o">PowerCert — Network Ports Explained (11m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=qqRYkcta6IE">Hussein Nasser — TCP vs UDP Crash Course with Node.js (41m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=CRdL1PcherM">NetworkChuck (OSI &amp; TCP/IP)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=ltBWJIhcjpA">Dmitry Figol (Crash Course)</a></li>
             </ul>
           </li>
-          <li>DNS &amp; How URLs Work
+          <li>Ports &amp; TCP vs UDP
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=27r4Bzuj5NQ">ByteByteGo — DNS Explained (6m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=AlkDbnbv7dk">ByteByteGo — What Happens When You Type a URL? (5m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=g2fT-g9PX9o">PowerCert (Ports)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=qqRYkcta6IE">Hussein Nasser (TCP vs UDP)</a></li>
             </ul>
           </li>
-          <li>HTTP, HTTPS &amp; TLS
+          <li>DNS &amp; URLs
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=iYM2zFP3Zn0">Traversy Media — HTTP Crash Course &amp; Exploration (39m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=WvSVSbGo0wI">ByteByteGo — HTTP vs HTTPS Explained (7m)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=86cQJ0MMses">Computerphile — TLS Handshake Explained (17m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=27r4Bzuj5NQ">ByteByteGo (DNS)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=AlkDbnbv7dk">ByteByteGo (Typing a URL)</a></li>
+            </ul>
+          </li>
+          <li>HTTP
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=iYM2zFP3Zn0">Traversy Media</a></li>
+            </ul>
+          </li>
+          <li>HTTPS &amp; TLS
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=WvSVSbGo0wI">ByteByteGo (HTTP vs HTTPS)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=86cQJ0MMses">Computerphile (TLS Handshake)</a></li>
             </ul>
           </li>
         </ul>
         <p><strong>📃 Task</strong></p>
         <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScB8MEoJEWOpbGW9VVFquEbY0E7aFZtHSEuE7w4NGCoG9dZcg/viewform">Level 0: Week 3 Quiz</a></p>
       </td>
+    </tr>
     </tr>
   </tbody>
 </table>
