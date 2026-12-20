@@ -132,38 +132,57 @@ By the end of this level, the learner should learn:
       </td>
     </tr>
     <tr>
+    <tr>
       <td align="center"><strong>Week 3</strong></td>
       <td>
         <p><strong>🎞️ Resources</strong></p>
-        <p>🌏 Arabic</p>
+        <p>🌏 Arabic <em>(~2h 50m)</em></p>
         <ul>
-          <li>Networking for Web Developers
+          <li>Networking Fundamentals
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=T-IriB2CLgE">Mohammad Mansour</a></li>
+              <li><a href="https://www.youtube.com/watch?v=ctojbQH5apc">Ali Shahin — Networking From Scratch (15m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=61kRxdZ5p-o">IT Dose — OSI Model (20m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=MfNheIcKCmM">IT Dose — TCP/IP vs OSI &amp; TCP/UDP (13m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=Nnv36wG_iCI">IT Dose — IP Address, Subnet &amp; NAT (14m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=RxFgqeyXh6c">IT Dose — Ports &amp; Port Numbers (11m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=XoDs9lokG1k">Cyberanda — TCP Protocol &amp; Handshakes (17m)</a></li>
             </ul>
           </li>
-          <li>HTTP &amp; HTTPS
+          <li>DNS
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=pi4gaFDBtMc">EraaSoft (HTTP Protocol)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=LxDYl0RZr4s">Mohamed Elkashef (HTTP vs HTTPS)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=s-9143t3cHA">IT Dose — DNS Explained (7m)</a></li>
+            </ul>
+          </li>
+          <li>HTTP, HTTPS &amp; TLS
+            <ul>
+              <li><a href="https://www.youtube.com/watch?v=pi4gaFDBtMc">EraaSoft — HTTP Protocol in Detail (22m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=PsdimP_-TKY">Ebrahem — HTTP Methods, Request &amp; Response Headers (27m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=LxDYl0RZr4s">Mohamed Elkashef — HTTP vs HTTPS (16m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=fBJAFYwEmnM">التقنية ببساطة — HTTPS, SSL/TLS &amp; Handshake (8m)</a></li>
             </ul>
           </li>
         </ul>
-        <p>🌏 English</p>
+        <p>🌏 English <em>(~3h 25m)</em></p>
         <ul>
-          <li>Network Fundamentals
+          <li>Networking Fundamentals
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=bdeV_TjNfFA">Tech With Diego (Networking 101)</a></li>            </ul>
+              <li><a href="https://www.youtube.com/watch?v=CRdL1PcherM">NetworkChuck — TCP/IP &amp; OSI Model (12m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=ltBWJIhcjpA">Dmitry Figol — Networking Fundamentals Crash Course (1h 08m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=g2fT-g9PX9o">PowerCert — Network Ports Explained (11m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=qqRYkcta6IE">Hussein Nasser — TCP vs UDP Crash Course with Node.js (41m)</a></li>
+            </ul>
           </li>
           <li>DNS &amp; How URLs Work
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=27r4Bzuj5NQ">ByteByteGo (DNS)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=AlkDbnbv7dk">ByteByteGo (Typing a URL)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=27r4Bzuj5NQ">ByteByteGo — DNS Explained (6m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=AlkDbnbv7dk">ByteByteGo — What Happens When You Type a URL? (5m)</a></li>
             </ul>
           </li>
-          <li>HTTP Crash Course
+          <li>HTTP, HTTPS &amp; TLS
             <ul>
-              <li><a href="https://www.youtube.com/watch?v=iYM2zFP3Zn0">Traversy Media</a></li>
+              <li><a href="https://www.youtube.com/watch?v=iYM2zFP3Zn0">Traversy Media — HTTP Crash Course &amp; Exploration (39m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=WvSVSbGo0wI">ByteByteGo — HTTP vs HTTPS Explained (7m)</a></li>
+              <li><a href="https://www.youtube.com/watch?v=86cQJ0MMses">Computerphile — TLS Handshake Explained (17m)</a></li>
             </ul>
           </li>
         </ul>
