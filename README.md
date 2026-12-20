@@ -91,7 +91,6 @@ By the end of this level, the learner should learn:
           <li>Git &amp; GitHub
             <ul>
               <li><a href="https://www.youtube.com/watch?v=N7qWNQxFq90">Yehia Tech (Crash Course)</a></li>
-              <li><a href="https://www.youtube.com/watch?v=Q6G-J54vgKc">Big Data Arabic (Optional Deep Dive)</a></li>
             </ul>
           </li>
           <li>What is a database?
